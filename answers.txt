@@ -1,0 +1,8 @@
+1. Google search input
+XPath: //textarea[@name='q']
+
+2. Google Search button
+XPath: (//input[@name='btnK'])[1]
+
+3. Google Images link
+XPath: //a[contains(@href,'imghp')]
